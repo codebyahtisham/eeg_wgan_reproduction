@@ -10,6 +10,7 @@ This project reproduces *Improving EEG Signal Classification Accuracy Using Wass
 ## Results at a glance
 
 **Reproduced:** the CNN and FNN baselines (within 4 points of the paper), generated EEG that is far closer to real data than noise (FID), and the overall shape of the power spectrum.
+
 **Not reproduced:** the accuracy gains. Adding generated data lowered accuracy in my setup.
 
 ### Classification accuracy (mean over 10 trials)
@@ -23,12 +24,12 @@ This project reproduces *Improving EEG Signal Classification Accuracy Using Wass
 Generated EEG scored 0.913 (eyes open) and 0.336 (eyes closed), against 37.2 and 6.5 for random noise.
 
 ### Power spectrum (red is real, blue is generated)
-<img src="results/psd_eyes_open.jpg" width="48%"> <img src="results/psd_eyes_closed.png" width="48%">
+<img src="results/PSD%20Eyes%20Open.jpg" width="48%"> <img src="results/PSD%20Eyes%20Close.png" width="48%">
 
 The generated signal follows the real spectrum up to about 40 Hz. The alpha bump near 10 Hz is weaker, and the 60 Hz power line peak is wider.
 
 ### Topographic maps (top row real, bottom row generated)
-<img src="results/topo_eyes_open.jpg" width="48%"> <img src="results/topo_eyes_closed.jpg" width="48%">
+<img src="results/Topographic%20Eye%20Open.jpg" width="48%"> <img src="results/Topographic%20Eyes%20close.jpg" width="48%">
 
 For eyes closed, alpha power peaks at the back of the head in both real and generated data, but the generated pattern is more spread out. The eyes open maps from the generator are less smooth.
 
