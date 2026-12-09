@@ -3,7 +3,7 @@
 # EEG Data Augmentation with WGAN-GP (Reproduction)
 
 Final project for CPEN 693, Applied Machine Learning, The University of Akron.
-Author: Ahtisham Saleem
+Presenter: Ahtisham Saleem
 
 ## About the paper
 This project reproduces *Improving EEG Signal Classification Accuracy Using Wasserstein Generative Adversarial Networks* by Park, Mahey and Adeniyi (arXiv:2402.09453, 2024). EEG data is scarce and noisy, which makes classifiers overfit. The paper trains a Wasserstein GAN with gradient penalty (WGAN-GP) to generate synthetic EEG, adds it to the training set, and reports accuracy gains of 12 to 20 points on an eyes open vs eyes closed task using the BCI2000 dataset.
